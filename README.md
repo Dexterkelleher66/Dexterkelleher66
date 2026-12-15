@@ -65,13 +65,15 @@ Developed an interactive analytics application featuring data exploration, predi
 
 ---
 
-### Customer Segmentation Analysis
 
-Applied clustering techniques to identify customer segments based on shared characteristics and develop actionable business recommendations.
+### CDC Analytics Dashboard with AI Chatbot
 
-**Skills:** R · K-Means Clustering · Hierarchical Clustering · Data Visualization
+Developed an interactive analytics dashboard using CDC data, combining data visualization with an AI-powered chatbot. The application enables users to explore public health data, identify trends, and interact with information through natural language questions.
 
-[View Project](YOUR_SEGMENTATION_REPOSITORY_URL)
+**Skills:** Python · Streamlit · Artificial Intelligence · Data Visualization · Dashboard Development
+
+[![View Project](https://img.shields.io/badge/View_Live_Application-1a1a2e?style=for-the-badge)](https://cdc-dashboard-with-aichatbot-qtadsfpxwd8mfzfltnm5bv.streamlit.app/)
+
 
 ## Connect With Me
 
