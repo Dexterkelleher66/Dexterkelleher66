@@ -1,30 +1,82 @@
-<h1 align="center">Hi 👋, I'm Dexter Kelleher</h1>
-<h3 align="center">Business Analytics & Information Management Student at Purdue University</h3>
 
-- 👨‍💻 All of my projects are available at [https://github.com/Dexterkelleher66/Dexterkelleher66](https://github.com/Dexterkelleher66/Dexterkelleher66)
+# Hi, I'm Dexter Kelleher 👋
 
-- 💬 Ask me about **Business Analytics, Data Visualization, and Predictive Modeling**
+### Business Analytics & Information Management Student | Purdue University
 
-- 📫 How to reach me **dkelleh@purdue.edu**
+## About Me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+I am a student at Purdue University's Daniels School of Business pursuing a degree in Business Analytics and Information Management with a concentration in Developmental Leadership. My interests include commercial banking, financial analysis, business strategy, and predictive analytics. I enjoy applying data-driven techniques to solve real-world business problems and support strategic decision-making. Through professional experiences and academic projects, I have developed skills in financial modeling, data visualization, machine learning, and business analytics.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> </p>
+## Education
 
-<!--
-**Dexterkelleher66/Dexterkelleher66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| Degree | Institution | Expected Graduation |
+|--------|-------------|---------------------|
+| B.S. Business Analytics & Information Management | Purdue University | 2028 |
 
-Here are some ideas to get you started:
+**Concentration:** Developmental Leadership
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Organizations:** Delta Sigma Pi, Larsen Leaders Academy
+
+## Professional Experience
+
+### J.P. Morgan
+**Incoming Commercial & Specialized Industries Summer Analyst — Summer 2027**
+
+### SPX Technologies
+**Commercial Strategy Intern — Summer 2026**
+
+- Conducted commercial strategy and business analytics initiatives.
+- Developed dashboards to evaluate regional performance and competitive positioning.
+- Analyzed engineering specification data to identify opportunities for business growth.
+
+## Skills & Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**Additional Skills:** Financial Modeling, Credit Analysis, Data Visualization, Optimization, Predictive Analytics, and Business Strategy.
+
+## Featured Projects
+
+### Hotel Booking Cancellation Prediction
+
+Developed and evaluated machine learning models to predict hotel booking cancellations. Created an interactive dashboard to communicate cancellation risk and provide actionable recommendations for hotel managers.
+
+**Skills:** Python · Scikit-learn · Random Forest · Logistic Regression · Data Visualization
+
+[![View Project](https://img.shields.io/badge/View_Live_Dashboard-1a1a2e?style=for-the-badge)](https://hotel-risk-dashboard.github.io/Dashboard/)
+
+---
+
+### USDA Analytics Project
+
+Developed an interactive analytics application featuring data exploration, predictive analysis, and visualizations to communicate findings and support decision-making.
+
+**Skills:** Python · Streamlit · Predictive Analytics · Data Visualization
+
+[![View Project](https://img.shields.io/badge/View_Live_Application-1a1a2e?style=for-the-badge)](https://udsaanalyticsproject-h8fjzvmebp2gs65r7kw3ht.streamlit.app/)
+
+---
+
+### Customer Segmentation Analysis
+
+Applied clustering techniques to identify customer segments based on shared characteristics and develop actionable business recommendations.
+
+**Skills:** R · K-Means Clustering · Hierarchical Clustering · Data Visualization
+
+[View Project](YOUR_SEGMENTATION_REPOSITORY_URL)
+
+## Connect With Me
+
+[![LinkedIn](www.linkedin.com/in/dexterkelleher)
+
+
+
+**Email:** dkelleh@purdue.edu
